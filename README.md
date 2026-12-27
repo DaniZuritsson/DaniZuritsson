@@ -24,7 +24,7 @@ I am a **Junior Cloud Engineer & Solutions Architect** based in Karlsruhe, Germa
 * **Higher Degree in IT Systems Administration**
 * **AWS Certified Solutions Architect – Associate** (2026)
 * **AWS Certified Security - Specialty (In Progress)
-* **Master's in Cybersecurity** (In Progress)
+* **Master's in Cybersecurity** (Completed, 2026)
 
 
 ---
