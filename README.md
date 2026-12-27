@@ -1,48 +1,47 @@
-# Hi! I'm Daniel Zurita 
+![d.zurita. Junior cloud, cybersecurity and systems engineer. AWS Certified Solutions Architect. Based in Karlsruhe, Germany.](assets/banner.svg)
 
-I am a **Junior Cloud Engineer & Solutions Architect** based in Karlsruhe, Germany. My technical expertise combines a solid foundation in Cloud Infrastructure Automation and Cybersecurity with an extensive background in managing large-scale, high-pressure operations and budget efficiency.
+# Hi, I'm Daniel Zurita
 
----
+I design infrastructure on AWS with Terraform, secure it, and administer the Linux systems behind it.
 
-### What I Do
-* **Cloud Architecture & Automation:** Designing resilient, multi-AZ cloud infrastructures on AWS using Infrastructure as Code (Terraform) and Packer.
-* **Cloud Security & DevSecOps:** Implementing least-privilege access (IAM), network hardening, vulnerability analysis, and secure CI/CD deployment pipelines.
-* **FinOps & Cost Optimization:** Auditing cloud environments with Python to eliminate resource waste and optimize cloud spend.
+Before IT, I spent six years as an executive chef in Stockholm, leading a team of 30+. That taught me to organise, prioritise and decide calmly when something fails.
 
----
+> "In a matter of days, he fully mastered our internal infrastructure, tools, and workflows."
+> CTO of Voxia, letter of recommendation, June 2026
 
-### Technical Stack
-* **Cloud Providers:** Amazon Web Services (AWS) 
-* **Infrastructure as Code (IaC):** Terraform, Packer
-* **Languages & Scripting:** Python (Pandas), Bash / Linux Shell, SQL
-* **Operating Systems & Security:** Linux Administration, Network Monitoring, Vulnerability Assessment
-* **Methodologies:** CI/CD (GitHub Actions), Containerization (Docker), High Availability & Fault Tolerance Design
+**Hiring for cloud, cybersecurity or systems?** Write to me and I'll show you what I can bring to your team.
 
----
+[Email](mailto:daniel.zurita.ramirez@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-zurita-ramirez-7199251ba)
 
-### Certifications
-* **Higher Degree in IT Systems Administration**
-* **AWS Certified Solutions Architect – Associate** (2026)
-* **AWS Certified Security - Specialty (In Progress)
-* **Master's in Cybersecurity** (Completed, 2026)
+## Projects
 
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[GastroOps](https://github.com/DaniZuritsson/gastroops)** | Management for professional kitchens: recipe costing, suppliers, stock and allergens. It joins my two careers | React, FastAPI, PostgreSQL, Docker |
+| **[Final master's project](https://github.com/DaniZuritsson/tfg-devsecops)** | A Flask app made vulnerable on purpose, then threat-modelled, fixed and scanned on every push | Python, Semgrep, pip-audit, Gitleaks |
+| **[Zalando on Black Friday](https://github.com/DaniZuritsson/Online-Store-technical-case-high-availability-asg)** | A website across two availability zones that scales with traffic and keeps its servers private | AWS, Terraform, Bash |
+| **[N26 database](https://github.com/DaniZuritsson/Online-Bank-technical-case)** | An isolated, encrypted PostgreSQL database with minimal access | AWS, Terraform, KMS |
 
----
+> **About the company cases.** They start from real needs at Zalando and N26. I built my own solutions independently, for this portfolio. The companies did not commission, review or use them.
 
-### Featured Projects (Production-Ready)
-* **[Project 1: Zalando- High-Availability Infrastructure]** - Automated multi-AZ web infrastructure with Terraform featuring dynamic Auto Scaling and Application Load Balancing.
-* **[Project 2: N26- Secure Database Migration]** - Zero-Trust architecture isolation for RDS database clusters using KMS encryption and strict Security Groups[cite: 1].
-* **[Project 3: Siemens- Server Hardening Pipeline]** - Automated Linux AMI creation using Packer and Bash provisioners integrated with security scanning.
+## What I work with
 
----
+| Area | Tools and skills |
+| --- | --- |
+| **Cloud** | AWS (EC2, S3, VPC, IAM, RDS), Terraform, high availability, cost optimisation |
+| **Security** | Vulnerability analysis, incident detection, least-privilege access, security scans in CI/CD |
+| **Systems** | Linux, Bash, Docker, network monitoring |
+| **Code and data** | Python, Pandas, SQL, HTML, CSS, JavaScript |
 
-### Languages
-* **Spanish:** Native
-* **English:** Fluent (Professional Working Proficiency)
-* **German:** Intermediate (B1)
-* **Swedish:** Intermediate (B1)
----
+## Education and certifications
 
-**How to reach me:** 
-[Email](mailto:daniel.zurita.ramirez@gmail.com) | [LinkedIn](linkedin.com/in/daniel-zurita-ramirez-7199251ba)
+- **AWS Certified Solutions Architect – Associate**, 2026
+- **AWS Certified Cloud Practitioner**, 2026
+- **Master's in Cybersecurity**, UCAM and The Power, completed in 2026
+- **Higher Degree in IT Systems Administration**, The Power, 2026
+- **Cybersecurity and ethical hacking**, Instituto Tecnológico Europeo, 2025
+- Next goal: **AWS Certified Security – Specialty**
 
+## Languages
+
+Spanish (native), English (fluent), German (B1), Swedish (B1)
