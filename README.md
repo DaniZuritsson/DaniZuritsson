@@ -1,4 +1,4 @@
-![d.zurita. Junior cloud, cybersecurity and systems engineer. AWS Certified Solutions Architect. Based in Karlsruhe, Germany.](assets/banner.svg)
+[![d.zurita. Junior cloud, cybersecurity and systems engineer. AWS Certified Solutions Architect. Based in Karlsruhe, Germany.](assets/banner.svg)](https://danielzurita.tech)
 
 # Hi, I'm Daniel Zurita
 
@@ -11,7 +11,7 @@ Before IT, I spent six years as an executive chef in Stockholm, leading a team o
 
 **Hiring for cloud, cybersecurity or systems?** Write to me and I'll show you what I can bring to your team.
 
-[Email](mailto:daniel.zurita.ramirez@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-zurita-ramirez-7199251ba)
+**[danielzurita.tech](https://danielzurita.tech)** · [Email](mailto:daniel.zurita.ramirez@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-zurita-ramirez-7199251ba)
 
 ## Projects
 
